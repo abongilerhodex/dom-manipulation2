@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f9;
+    }
+
+    #profileCard {
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      border-radius: 1px;
+      padding: 25px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .active-status {
+      background-color: #e6fffa !important;
+      border-color: #2ecc71 !important;
+      box-shadow: 0 4px 12px rgba(46, 204, 113, 0.3) !important;
+    }
+
+    #profileImage {
+      width: 100px;
+      height: 100px;
+      border-radius: 4px;
+      object-fit: cover;
+    }
+
+    button {
+      margin: 15px;
+      padding: 8px 12px;
+      cursor: pointer;
+      border: none;
+      border-radius: 4px;
+      background-color: #55675f;
+      color: white;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="profileCard">
+    <img id="profileImage" src="https://placehold.co/100x100" alt="Profile Picture">
+    <h2 id="profileName">John Doe</h2>
+    <p id="profileRole">Software Developer</p>
+    <p id="profileBio">Passionate about coding and learning new technologies.</p>
+
+    <button id="updateNameBtn">Update Name</button>
+    <button id="updateRoleBtn">Update Role</button>
+    <button id="toggleStatusBtn">Toggle Active Status</button>
+    <button id="changeImageBtn">Change Image</button>
+  </div>
+
+  <script src="javas.js"></script>
+</body>
+</html>
